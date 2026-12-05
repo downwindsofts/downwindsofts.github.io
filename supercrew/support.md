@@ -36,8 +36,8 @@ install folder; SuperCrew puts its package there, and you link it into Community
 **Bugs et suggestions :** [GitHub issues](https://github.com/downwindsofts/downwindsofts.github.io/issues)
 (compte GitHub gratuit nécessaire), ou par e-mail.
 
-Pour nous aider, indique :
+Pour nous aider, indiquez :
 
 - l'avion, les aéroports de départ et d'arrivée, et le moment du vol (heure UTC si possible) ;
-- ce que tu attendais et ce que SuperCrew a fait ou dit ;
-- ta version de SuperCrew (Réglages › À propos) et ton édition de MSFS 2024 (Microsoft Store ou Steam).
+- ce que vous attendiez et ce que SuperCrew a fait ou dit ;
+- votre version de SuperCrew (Réglages › À propos) et votre édition de MSFS 2024 (Microsoft Store ou Steam).

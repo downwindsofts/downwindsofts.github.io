@@ -59,17 +59,17 @@ Questions: **downwindsofts@gmail.com**
 *Dernière mise à jour : 5 décembre 2026 · Éditeur : Downwind Software*
 
 **En bref : SuperCrew ne collecte aucune donnée personnelle. Pas de compte, pas de statistiques d'usage, pas de
-publicité, pas de rapport de plantage. Tout ce qu'il enregistre reste sur ton ordinateur.**
+publicité, pas de rapport de plantage. Tout ce qu'il enregistre reste sur votre ordinateur.**
 
-## Ce qui reste sur l'ordinateur
+## Ce qui reste sur votre ordinateur
 
-- Les réglages (langue, voix, mode d'équipage, dossiers…).
-- Les journaux et enregistrements de vol (positions, vitesses, phases, échanges radio des vols simulés), utilisés pour
+- Vos réglages (langue, voix, mode d'équipage, dossiers…).
+- Vos journaux et enregistrements de vol (positions, vitesses, phases, échanges radio des vols simulés), utilisés pour
   le débriefing et conservés dans le dossier local de SuperCrew. Ils ne sont jamais envoyés.
 - Le modèle de voix, une fois téléchargé.
 
 SuperCrew communique avec Microsoft Flight Simulator, avec les avions (par exemple l'interface locale du Fenix A320) et
-avec la tablette EFB du simulateur uniquement sur l'ordinateur lui-même (localhost).
+avec la tablette EFB du simulateur uniquement sur votre ordinateur (localhost).
 
 ## Ce qui passe par Internet
 
@@ -82,22 +82,22 @@ SuperCrew ne fait que deux types de requêtes, sans identifiant, compte ni infor
    modèle Kokoro publié par le projet sherpa-onnx. Déclaration de confidentialité de GitHub :
    https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
 
-Comme pour toute requête Internet, ces serveurs voient l'adresse IP. SuperCrew ne leur envoie rien d'autre.
+Comme pour toute requête Internet, ces serveurs voient votre adresse IP. SuperCrew ne leur envoie rien d'autre.
 
 ## Composants Microsoft
 
 SuperCrew est distribué par le Microsoft Store et affiche son écran avec Microsoft Edge WebView2. Microsoft peut
-collecter des données de diagnostic selon les réglages de Windows et sa déclaration de confidentialité
+collecter des données de diagnostic selon vos réglages de Windows et sa déclaration de confidentialité
 (https://privacy.microsoft.com). SuperCrew n'y ajoute rien.
 
 ## Enfants
 
 SuperCrew ne collecte sciemment aucune donnée, de personne, enfants compris.
 
-## Supprimer ses données
+## Supprimer vos données
 
-Désinstaller SuperCrew supprime ses réglages, journaux et modèle de voix. Le paquet SuperCrew installé dans le dossier
-Community de Microsoft Flight Simulator (ou le dossier d'add-ons) se supprime comme n'importe quel add-on.
+Désinstaller SuperCrew supprime vos réglages, journaux et le modèle de voix. Le paquet SuperCrew installé dans le
+dossier Community de Microsoft Flight Simulator (ou votre dossier d'add-ons) se supprime comme n'importe quel add-on.
 
 ## Modifications et contact
 
