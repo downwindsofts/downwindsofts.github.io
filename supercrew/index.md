@@ -4,7 +4,7 @@ title: SuperCrew
 
 # SuperCrew
 
-*SuperCrew, for lazy Captains! Sometimes, you just want to fly… and let someone else do the talking.*
+*SuperCrew, for lazy Captains! Sometimes, you just want to fly… let someone else do the talking, and enjoy the view.*
 
 **A virtual first officer and air traffic control for Microsoft Flight Simulator 2024.**
 
