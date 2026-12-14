@@ -4,6 +4,8 @@ title: SuperCrew
 
 # SuperCrew
 
+*SuperCrew, for lazy Captains! Sometimes, you just want to fly… and let someone else do the talking.*
+
 **A virtual first officer and air traffic control for Microsoft Flight Simulator 2024.**
 
 Fly as the captain: your copilot reads the checklists, runs the flows and makes the callouts, while ATC clears,
