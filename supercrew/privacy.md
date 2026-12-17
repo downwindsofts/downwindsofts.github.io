@@ -1,5 +1,6 @@
 ---
 title: SuperCrew — Privacy policy
+layout: supercrew
 ---
 
 # SuperCrew — Privacy policy
