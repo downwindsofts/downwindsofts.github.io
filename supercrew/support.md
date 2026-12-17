@@ -5,7 +5,7 @@ layout: supercrew
 
 # SuperCrew — Support
 
-**Email:** [downwindsofts@gmail.com](mailto:downwindsofts@gmail.com)
+**Email:** [downwindsofts@gmail.com](mailto:downwindsofts@gmail.com)<br>
 **Bug reports and suggestions:** [GitHub issues](https://github.com/downwindsofts/downwindsofts.github.io/issues)
 (a free GitHub account is needed), or by email.
 
@@ -17,7 +17,7 @@ To help us find a problem, please tell us:
 
 ## Common questions
 
-**SuperCrew says "MSFS not running".** Start Microsoft Flight Simulator 2024 and load a flight, then press Connect.
+**SuperCrew says "MSFS not running".** Start Microsoft Flight Simulator 2024 and load a flight, then press Start the flight.
 
 **The copilot doesn't act in the cockpit, or the taxi chevrons don't appear.** SuperCrew installs its own package in
 MSFS's Community folder at first launch. Check Settings › General › SuperCrew package in MSFS: it should say it is
@@ -33,7 +33,7 @@ install folder; SuperCrew puts its package there, and you link it into Community
 
 # SuperCrew — Assistance
 
-**E-mail :** [downwindsofts@gmail.com](mailto:downwindsofts@gmail.com)
+**E-mail :** [downwindsofts@gmail.com](mailto:downwindsofts@gmail.com)<br>
 **Bugs et suggestions :** [GitHub issues](https://github.com/downwindsofts/downwindsofts.github.io/issues)
 (compte GitHub gratuit nécessaire), ou par e-mail.
 
