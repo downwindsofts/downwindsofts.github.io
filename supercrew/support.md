@@ -27,7 +27,8 @@ installed. If MSFS was running at that moment, restart it.
 install folder; SuperCrew puts its package there, and you link it into Community with your tool or the
 "Create the link in Community" button.
 
-**No voice at first launch.** SuperCrew downloads its voice model (about 330 MB) once; the voices start when it is done.
+**A different voice at first launch.** SuperCrew downloads its natural voices (about 330 MB) once, at first launch.
+Meanwhile, your crew speaks with a Windows voice; the natural voices take over as soon as they are ready.
 
 ---
 
