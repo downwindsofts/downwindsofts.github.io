@@ -12,7 +12,7 @@
 <header class="page-top">
  <div class="wrap top">
   <a class="brand hud" href="/supercrew/"><img src="/supercrew/img/icon.png" alt="">SuperCrew</a>
-  <nav><a href="/supercrew/#features">Features</a><a href="/supercrew/#aircraft">Aircraft</a><a href="/supercrew/support">Support</a></nav>
+  <nav><a href="/supercrew/#features">Features</a><a href="/supercrew/#aircraft">Aircraft</a>{% if page.lang == "fr" %}<a href="/supercrew/guide/fr/">Guide</a>{% else %}<a href="/supercrew/guide/en/">Guide</a>{% endif %}<a href="/supercrew/support">Support</a>{% if page.url contains "/guide/fr/" %}<a href="{{ page.url | replace: '/guide/fr/', '/guide/en/' }}" hreflang="en">English</a>{% elsif page.url contains "/guide/en/" %}<a href="{{ page.url | replace: '/guide/en/', '/guide/fr/' }}" hreflang="fr">Français</a>{% endif %}</nav>
  </div>
 </header>
 
