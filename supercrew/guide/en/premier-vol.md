@@ -48,6 +48,26 @@ doesn't use are hidden.
 | **Radio copilot** | only does the radio: calls, readbacks, frequencies, ATIS. |
 | **Copilot, with another ATC** | does everything but the radio, left to your other ATC. |
 
+In detail:
+
+| | Full | Hands-off | Radio | With another ATC |
+|---|:---:|:---:|:---:|:---:|
+| Does his flows on the cockpit controls | ✓ | — | — | ✓ |
+| Asks you for the controls you keep | ✓ | — | — | ✓ |
+| Reads the checklists | ✓ | ✓ | — | ✓ |
+| Makes the callouts (takeoff, speed, approach…) | ✓ | ✓ | — | ✓ |
+| Talks to SuperCrew's ATC (calls, readbacks) | ✓ | ✓ | ✓ | — |
+| Tunes the COM frequencies | ✓ ¹ | — | ✓ | — |
+| Tunes the NAV frequencies and the course | ✓ ¹ | — | ✓ | ✓ ¹ |
+| Sums up the ATIS | ✓ | ✓ | ✓ | — |
+| SuperCrew's pushback and taxi chevrons | ✓ | ✓ | ✓ | — |
+| The crew waits for you on board (**Start the flight**) | ✓ | ✓ | — | ✓ |
+
+¹ Unless you keep your radios (**Settings › Crew › Who does what in the flows**).
+
+In **Hands-off copilot**, the copilot touches nothing, radios included: you set the frequencies the controller
+gives.
+
 When not **Full copilot**, the mode is shown in the title bar: a click on it opens **Settings › Crew**.
 On the ground with the engines off, a change of mode applies at once.
 

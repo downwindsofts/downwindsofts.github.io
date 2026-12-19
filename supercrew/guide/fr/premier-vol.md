@@ -48,6 +48,26 @@ que votre mode n'utilise pas ne sont pas affichés.
 | **Copilote radio** | ne fait que la radio : appels, collationnements, fréquences, ATIS. |
 | **Copilote, avec un autre ATC** | fait tout sauf la radio, laissée à votre autre ATC. |
 
+En détail :
+
+| | Complet | Sans les mains | Radio | Avec un autre ATC |
+|---|:---:|:---:|:---:|:---:|
+| Fait ses flows sur les commandes du cockpit | ✓ | — | — | ✓ |
+| Vous demande les commandes que vous gardez | ✓ | — | — | ✓ |
+| Lit les check-lists | ✓ | ✓ | — | ✓ |
+| Fait les annonces (décollage, vitesse, approche…) | ✓ | ✓ | — | ✓ |
+| Parle à l'ATC de SuperCrew (appels, collationnements) | ✓ | ✓ | ✓ | — |
+| Règle les fréquences COM | ✓ ¹ | — | ✓ | — |
+| Règle les fréquences NAV et la course | ✓ ¹ | — | ✓ | ✓ ¹ |
+| Résume l'ATIS | ✓ | ✓ | ✓ | — |
+| Repoussage et chevrons de roulage de SuperCrew | ✓ | ✓ | ✓ | — |
+| L'équipage vous attend à bord (**Commencer le vol**) | ✓ | ✓ | — | ✓ |
+
+¹ Sauf si vous gardez vos radios (**Réglages › Équipage › Qui actionne quoi dans les flows**).
+
+En **Copilote sans les mains**, le copilote ne touche à rien, radios comprises : c'est vous qui affichez les
+fréquences que le contrôleur donne.
+
 Hors **Copilote complet**, le mode est rappelé dans la barre de titre : un clic dessus ouvre **Réglages › Équipage**.
 Au sol moteurs arrêtés, un changement de mode s'applique tout de suite.
 
