@@ -1,0 +1,59 @@
+---
+layout: supercrew
+lang: fr
+title: SuperCrew — Installation
+---
+
+# Installation
+
+Il vous faut **Microsoft Flight Simulator 2024** (édition Microsoft Store ou Steam) sur un PC Windows 10 ou 11, 64 bits.
+
+## 1. L'appli
+
+Installez SuperCrew depuis le **Microsoft Store**, puis lancez-la. Elle s'ouvre dans une petite fenêtre, à poser à côté
+du simulateur ou sur un second écran (l'épingle de la barre de titre la garde au premier plan).
+
+## 2. Le paquet SuperCrew dans MSFS
+
+SuperCrew a besoin de son propre paquet dans le simulateur. Il contient :
+
+- le **pont**, qui permet au copilote de manœuvrer les commandes du cockpit et de lire votre route de l'EFB ;
+- l'**appli EFB SuperCrew**, sur la tablette du cockpit (pratique en VR) ;
+- les **chevrons de roulage** verts, qui montrent au sol l'itinéraire donné par le contrôleur.
+
+Au premier lancement, SuperCrew l'installe tout seul dans le dossier **Community** de MSFS.
+**Faites-le simulateur fermé** : MSFS ne voit un nouveau paquet qu'à son démarrage.
+
+SuperCrew affiche **« MSFS 2024 introuvable »** ? MSFS n'a encore jamais été lancé sur ce compte Windows : lancez-le une
+première fois, fermez-le, puis relancez SuperCrew.
+
+Pour vérifier : **Réglages › Général › Paquet SuperCrew dans MSFS**. Il doit indiquer « Paquet SuperCrew installé ».
+
+> **Vous rangez vos add-ons ailleurs (Addons Linker, autre disque) ?** Choisissez ce dossier comme *Dossier
+> d'installation*, cliquez **Installer**, puis **Créer le lien dans Community** (ou liez-le avec votre outil habituel).
+
+## 3. La voix
+
+Le copilote et les contrôleurs parlent avec des voix de synthèse qui tournent sur votre PC (aucun service en ligne).
+Au premier lancement, SuperCrew télécharge la voix **Kokoro** (334 Mo, une seule fois ; environ 370 Mo sur le
+disque) depuis github.com, sans rien vous demander : la barre d'état affiche la progression. Le fichier est vérifié
+avant d'être installé. Pendant le téléchargement, le copilote parle déjà avec une voix de Windows ; Kokoro prend le
+relais dès qu'elle est prête. Sans connexion ce jour-là, SuperCrew réessaie au lancement suivant.
+
+Les phrases déjà prononcées sont gardées sur le disque pour être rejouées aussitôt (500 Mo au plus ; les plus
+anciennes sont effacées d'elles-mêmes).
+
+Vous choisissez les voix dans **Réglages › Voix** et **Réglages › ATC, sol**, avec un bouton pour
+les écouter.
+
+## 4. Le bouton de réponse (conseillé)
+
+Le copilote vous pose des questions (« Before start checklist? ») : vous répondez avec **le bouton de réponse**.
+Assignez-le à un bouton de votre manette ou à une touche du clavier : **Réglages › C/L, manette, clavier**. Il
+fonctionne même quand la fenêtre de SuperCrew n'est pas au premier plan.
+
+## C'est prêt
+
+Passez au [premier vol](premier-vol.md).
+
+<nav class="guide-nav"><a href="./">← Sommaire du guide</a></nav>
