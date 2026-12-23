@@ -7,7 +7,7 @@ title: SuperCrew — Le contrôle aérien
 # Le contrôle aérien
 
 SuperCrew a son propre contrôle aérien, indépendant de celui de MSFS : **désactivez l'ATC du simulateur** pour ne pas
-entendre les deux. Les échanges sont en anglais, avec la phraséologie réelle. Le copilote tient la radio : il appelle,
+entendre les deux (sauf [en carrière](#en-carrière)). Les échanges sont en anglais, avec la phraséologie réelle. Le copilote tient la radio : il appelle,
 collationne et règle les fréquences.
 
 ## Du stand au stand
@@ -59,5 +59,23 @@ vous ou votre contrôleur devez parler. Leur nombre et leur volume se règlent d
 
 Pour voler avec un autre logiciel de contrôle aérien, choisissez le mode **Copilote, avec un autre ATC** (**Réglages › Équipage**) :
 le copilote fait tout sauf la radio.
+
+Vous préférez l'ATC du simulateur ? Dans ce même mode, cochez **L'ATC du jeu avec nos voix** (**Réglages › ATC, sol**) : il
+garde la main, avec les voix de SuperCrew et votre copilote à la radio. Les réglages à faire dans MSFS sont indiqués sous
+l'option.
+
+## En carrière
+
+Votre équipage vous accompagne pendant vos missions, sans rien à choisir : SuperCrew les reconnaît. **Laissez l'ATC du
+simulateur activé** : au sol, c'est lui qui compte pour la mission. En vol, celui de SuperCrew prend la main ; pour garder
+celui du simulateur jusqu'au bout, décochez **Missions de carrière : notre ATC en vol** (**Réglages › ATC, sol**).
+
+Avant chaque mission, dans MSFS :
+
+- **Ouvrez la fenêtre ATC** une fois dans le cockpit, et gardez-la ouverte pendant tout le vol. Vous pouvez la réduire dans
+  un coin, mais ne la fermez pas : votre copilote en a besoin pour tenir la radio.
+- **Laissez les sous-titres activés.**
+
+S'il manque quelque chose, le copilote vous le dit.
 
 <nav class="guide-nav"><a href="./">← Sommaire du guide</a></nav>

@@ -9,10 +9,16 @@ title: SuperCrew — Settings
 The gear in the title bar opens the settings, on the side of the window: the crew carries on while you set things.
 **Escape** closes them. Each setting has a tooltip: hover over it with the mouse.
 
+## Essentials
+
+What you use every day, on one page: the mode, the respond button, the voices and their volume, the language and the
+theme. The rest is in the other tabs.
+
 ## General
 
 - **Language** of the interface, applied at once. The radio, the callouts and the checklists stay in English.
-- **Simulator**: **Connect when a flight is loaded**, **Start with MSFS**.
+- **Simulator**: **Connect when a flight is loaded**, **Start with MSFS**,
+  **WinCtrl (ex-WinWing) MCDU screen** (see [Aircraft](avions.md#winctrl-ex-winwing-mcdu-screen)).
 - **Appearance**: the theme (Airbus, Boeing, Colors, Horizon, or automatic by aircraft), the background transparency.
 - **Record flights**: for the [debrief](debriefing.md) and to help us analyze a problem.
 - **SuperCrew package in MSFS**: its state, its install folder, **Install** and **Create the link in Community**.
@@ -22,6 +28,8 @@ The gear in the title bar opens the settings, on the side of the window: the cre
 - **Mode**: what the crew does (see [First flight](premier-vol.md#the-mode)).
 - **Call out each flow action**: to learn the flows; unticked, they are silent as on the line.
 - **Who does what in the flows**: what you keep, control by control.
+- **The copilot answers the checklist items he can check**: see [Checklists](check-lists.md).
+- **Cabin announcements**: the purser and the flight deck speak to the passengers.
 - **Check my controls**: see [Aircraft](avions.md#check-your-controls).
 
 ## ATC, GND
@@ -31,6 +39,7 @@ The gear in the title bar opens the settings, on the side of the window: the cre
 - **Other aircraft on the frequency** (none, light, busy) and their volume.
 - **Copilot radio calls on the ground**: by himself, or on your order.
 - **VFR circuit**: the copilot's help, or radio only.
+- **Career missions: our ATC in flight**: see [In career mode](atc.md#in-career-mode).
 - **On the ground**: **Taxi chevrons**, **Pushback by SuperCrew** and its speed.
 
 ## C/L, joystick, keys

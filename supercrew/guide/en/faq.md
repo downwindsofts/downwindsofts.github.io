@@ -12,10 +12,13 @@ title: SuperCrew — Troubleshooting
 **Start the flight** becomes available. If **"MSFS not found"** shows when you connect, the simulator was closed in
 the meantime: start it again, load a flight, then try again.
 
+**"MSFS in the menus: load a flight".** SuperCrew waits until you are in the cockpit. The career's screens, between two
+missions, count as menus too.
+
 **"Aircraft changed: connect again".** You changed aircraft while SuperCrew was connected: disconnect, then connect
 again.
 
-**The main screen doesn't look as usual, and the log mentions WebView2.** SuperCrew's main screen uses Microsoft
+**The main screen doesn't show, and SuperCrew mentions WebView2.** SuperCrew's main screen uses Microsoft
 Edge WebView2, which comes with Windows 11 and almost every up-to-date Windows 10. If it is missing, SuperCrew shows
 a fallback screen. Install WebView2 from
 [Microsoft's page](https://go.microsoft.com/fwlink/p/?LinkId=2124703), then restart SuperCrew.
@@ -73,7 +76,7 @@ please"), ask for it from the aircraft's tablet (on the ATR, its own tablet: DC 
 **No voice.** Check that **voice callouts** are on (status bar) and the volume in **Settings › Voices**. On first
 launch, the natural voice downloads: wait for the download to finish.
 
-**The natural voice doesn't install.** The flight log says why (connection, disk space, file rejected by the check). SuperCrew
+**The natural voice doesn't install.** Check your connection and the disk space. SuperCrew
 tries again at each launch; meanwhile, it speaks with an English Windows voice.
 
 **"No English voice".** Callouts are in English, as in real life. If the natural voice isn't available, SuperCrew uses

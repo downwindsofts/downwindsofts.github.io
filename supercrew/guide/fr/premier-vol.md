@@ -20,11 +20,12 @@ Le plus simple pour découvrir SuperCrew : un vol court, au parking, avion froid
 
 ## Commencer le vol
 
-Réglez d'abord ce que vous voulez (voir *Le mode*, ci-dessous), puis cliquez **Commencer le vol** dans SuperCrew : il se
-connecte à MSFS et l'équipage commence aussitôt. Il reconnaît l'avion :
+L'écran *Votre prochain vol* vous dit quand tout est prêt, et rappelle comment envoyer le plan et répondre au copilote.
+Au vert, cliquez **Commencer le vol**. SuperCrew se connecte à MSFS et l'équipage commence aussitôt. Il reconnaît
+l'avion :
 
-- **Fenix A320, FlyByWire A32NX, Boeing 737 MAX 8, ATR 42-600** : profils dédiés, le copilote manœuvre ses
-  commandes et lit ses propres check-lists.
+- **Fenix A320, FlyByWire A32NX, A320neo V2 et A330 d'iniBuilds, Boeing 737 MAX 8, ATR 42-600** : profils dédiés, le
+  copilote manœuvre ses commandes et lit ses propres check-lists.
 - **Les autres avions** : le copilote lit les check-lists de l'avion (celles de son EFB), fait les annonces et tient
   la radio, mais ne touche qu'aux commandes standard. C'est vous qui manœuvrez le reste.
 
@@ -38,7 +39,8 @@ même façon : **Commencer le vol**, ou la mise sous tension.
 
 ## Le mode
 
-Dans **Réglages › Équipage** (la première section), choisissez ce que fait l'équipage. Les autres réglages s'adaptent : ceux
+**Copilote complet** est choisi au départ : rien à faire si c'est ce que vous voulez. Pour en changer : **Réglages ›
+Équipage**. Les autres réglages s'adaptent : ceux
 que votre mode n'utilise pas ne sont pas affichés.
 
 | Mode | Le copilote… |

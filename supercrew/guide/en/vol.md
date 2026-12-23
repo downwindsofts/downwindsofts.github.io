@@ -19,7 +19,7 @@ mode; here, the **Full copilot** mode.
   He then checks your cleared altitude and your transponder.
 - **The preparation checklists.** "… checklist?": answer with your button, he reads it.
 
-The departure sequence shows in the log: SuperCrew only offers a step once the previous one is done.
+SuperCrew follows the departure sequence: it only offers a step once the previous one is done.
 
 ## Pushback and engine start
 
@@ -64,6 +64,11 @@ No pushback (an angled stand, a power-out exit)? The copilot then asks for engin
 - The controller gives you the runway exit, then a **free stand** and the taxi route to it.
 - After landing checklist, at the gate, then securing the aircraft: the flight is over.
 - The crew waits for the next one: **Start the flight**, or powering up.
+
+## In the cabin
+
+The purser and the flight deck speak to the passengers, from the welcome to the arrival. To fly without them: untick
+**Cabin announcements** in **Settings › Crew**.
 
 ## When something gets stuck
 

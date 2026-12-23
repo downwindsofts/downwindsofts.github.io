@@ -21,10 +21,10 @@ Avionics**. Load the flight and wait until you are in the cockpit, aircraft cold
 
 ## 2. Start the flight
 
-![SuperCrew, flight loaded: the Start the flight button at the top](../fr/images/tuto/02-commencer.png)
+![SuperCrew, flight loaded: the Start the flight button](../fr/images/tuto/02-commencer.png)
 
-In SuperCrew, click **Start the flight**. The crew boards: the aircraft's name and the phase show at the top, its
-checklists on the left.
+Once the flight is loaded, the screen shows a green **Ready**: click **Start the flight**. The crew boards: the aircraft's
+name and the phase show at the top, its checklists on the left.
 
 ## 3. Power up and preparation
 

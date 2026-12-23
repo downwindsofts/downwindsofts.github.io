@@ -13,6 +13,8 @@ You need **Microsoft Flight Simulator 2024** (Microsoft Store or Steam edition) 
 Install SuperCrew from the **Microsoft Store**, then start it. It opens in a small window, to place next to the
 simulator or on a second screen (the pin in the title bar keeps it on top).
 
+When a new version is out, the *Your next flight* screen offers it: **Install**, then start SuperCrew again.
+
 ## 2. The SuperCrew package in MSFS
 
 SuperCrew needs its own package in the simulator. It contains:
@@ -22,7 +24,8 @@ SuperCrew needs its own package in the simulator. It contains:
 - the green **taxi chevrons**, which show on the ground the route given by the controller.
 
 On first launch, SuperCrew installs it by itself in the MSFS **Community** folder.
-**Do it with the simulator closed**: MSFS only sees a new package when it starts.
+**Do it with the simulator closed**: MSFS only sees a new package when it starts. If it was running, SuperCrew asks you to
+restart it.
 
 SuperCrew shows **"MSFS 2024 not found"**? MSFS has never been started on this Windows account yet: start it once,
 close it, then restart SuperCrew.
@@ -48,8 +51,8 @@ You choose the voices in **Settings › Voices** and **Settings › ATC, GND**, 
 ## 4. The respond button (recommended)
 
 The copilot asks you questions ("Before start checklist?"): you answer with **the respond button**.
-Assign it to a joystick button or a key: **Settings › C/L, joystick, keys**. It works even when the SuperCrew window
-is not in front.
+**Ctrl+Shift+Space** works right away, even when the SuperCrew window is not in front. Handier in flight: a joystick
+button, with **Assign to my joystick** on the *Your next flight* screen.
 
 ## Ready
 

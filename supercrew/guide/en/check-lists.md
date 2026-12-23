@@ -15,12 +15,14 @@ tells you and waits.
 The checklist card, on the left of the window, shows the current checklist and the item to answer. Its buttons let
 you start a checklist, **mark it done** without reading it, or **stop** it.
 
+To answer less often, tick **The copilot answers the checklist items he can check** (**Settings › Crew**): only what is
+wrong, or what he can't check, is left to you.
+
 A question cut off by the radio or a callout is asked again right after.
 
 ## Where they come from
 
-- **Aircraft with a dedicated profile** (Fenix A320, FlyByWire A32NX, Boeing 737 MAX 8, ATR 42-600): SuperCrew's
-  checklists for that aircraft.
+- **Aircraft with a dedicated profile** (see [Aircraft](avions.md)): SuperCrew's checklists for that aircraft.
 - **All the others**: those of the aircraft's EFB in MSFS 2024. The **EFB checklist level** (Standard, Advanced,
   Expert) sets how many items are read.
 

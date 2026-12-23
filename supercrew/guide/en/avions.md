@@ -15,6 +15,8 @@ reads its own checklists.
 
 - **Fenix A320**
 - **FlyByWire A32NX**
+- **Airbus A320neo V2** (iniBuilds)
+- **Airbus A330** (iniBuilds)
 - **Boeing 737 MAX 8** (MSFS 2024)
 - **ATR 42-600** (MSFS 2024): the copilot asks you for the condition levers at the right moment of the engine start.
 
@@ -34,6 +36,20 @@ move it through all its positions. He can then check it during the checklists.
 
 **PMDG 737**: **Radio copilot** mode only (ATC and the radio, no flows or checklists). Your choice of mode comes back
 with the next aircraft.
+
+## WinCtrl (ex-WinWing) MCDU screen
+
+With the iniBuilds **A320neo V2** and **A330**, SuperCrew shows the captain's MCDU on your WinCtrl (ex-WinWing) MCDU.
+You need **MobiFlight**; the keys go through your MobiFlight profile, SuperCrew only handles the screen.
+
+1. Plug in the MCDU and start MobiFlight.
+2. Tick **Settings › General › WinCtrl (ex-WinWing) MCDU screen**.
+3. In MSFS, pop out the captain's MCDU screen: **right Alt + click** on it. Do it again if you close its window.
+
+The popped-out window may be covered by another one, but not minimized: the screen would stop updating. Under the
+option, SuperCrew tells you what is missing: MobiFlight, the MCDU or the window.
+
+For other aircraft, leave it to MobiFlight: the option has no effect.
 
 ## Check your controls
 

@@ -12,10 +12,13 @@ title: SuperCrew — Dépannage
 **Commencer le vol** devient disponible. Si **« MSFS introuvable »** apparaît au moment de vous connecter, le
 simulateur s'est fermé entre-temps : relancez-le, chargez un vol, puis réessayez.
 
+**« MSFS dans les menus : chargez un vol ».** SuperCrew attend que vous soyez dans le cockpit. C'est aussi le cas dans les
+écrans de la carrière, entre deux missions.
+
 **« Avion changé : reconnectez-vous ».** Vous avez changé d'avion pendant que SuperCrew était connecté : déconnectez,
 puis reconnectez.
 
-**L'écran principal n'a pas son aspect habituel, et le journal parle de WebView2.** L'écran principal de SuperCrew
+**L'écran principal ne s'affiche pas, et SuperCrew parle de WebView2.** L'écran principal de SuperCrew
 utilise Microsoft Edge WebView2, présent sur Windows 11 et sur presque tous les Windows 10 à jour. S'il manque,
 SuperCrew affiche un écran de secours. Installez WebView2 depuis la
 [page de Microsoft](https://go.microsoft.com/fwlink/p/?LinkId=2124703), puis relancez SuperCrew.
@@ -74,8 +77,7 @@ on the tablet please »), demandez-le depuis la tablette de l'avion (sur l'ATR, 
 **Pas de voix.** Vérifiez que les **annonces vocales** sont activées (barre d'état) et le volume dans **Réglages ›
 Voix**. Au premier lancement, la voix naturelle se télécharge : attendez la fin du téléchargement.
 
-**La voix naturelle ne s'installe pas.** Le journal du vol dit pourquoi (connexion, place sur le disque, fichier refusé à la
-vérification). SuperCrew réessaie à chaque lancement ; en attendant, il parle avec une voix anglaise de Windows.
+**La voix naturelle ne s'installe pas.** Vérifiez votre connexion et la place sur le disque. SuperCrew réessaie à chaque lancement ; en attendant, il parle avec une voix anglaise de Windows.
 
 **« Installez une voix anglaise ».** Les annonces sont en anglais, comme en vrai. Si la voix naturelle n'est pas
 disponible, SuperCrew se sert d'une voix anglaise de Windows : **Paramètres Windows › Heure et langue › Voix**,

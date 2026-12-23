@@ -7,7 +7,7 @@ title: SuperCrew — Air traffic control
 # Air traffic control
 
 SuperCrew has its own air traffic control, separate from MSFS's: **turn off the simulator's ATC** so you don't hear
-both. Exchanges are in English, with real-world phraseology. The copilot handles the radio: he calls, reads back and
+both (except [in career mode](#in-career-mode)). Exchanges are in English, with real-world phraseology. The copilot handles the radio: he calls, reads back and
 sets the frequencies.
 
 ## From gate to gate
@@ -60,5 +60,22 @@ controller need to speak. Their number and volume are set in **Settings › ATC,
 
 To fly with another air traffic control program, choose the **Copilot, with another ATC** mode
 (**Settings › Crew**): the copilot does everything but the radio.
+
+You prefer the simulator's ATC? In that same mode, tick **The game's ATC with our voices** (**Settings › ATC, GND**): it
+stays in charge, with SuperCrew's voices and your copilot on the radio. What to set in MSFS is shown under the option.
+
+## In career mode
+
+Your crew flies your missions with you, with nothing to choose: SuperCrew recognizes them. **Leave the simulator's ATC
+on**: on the ground, it is the one that counts for the mission. In flight, SuperCrew's takes over; to keep the
+simulator's to the end, untick **Career missions: our ATC in flight** (**Settings › ATC, GND**).
+
+Before each mission, in MSFS:
+
+- **Open the ATC window** once in the cockpit, and keep it open for the whole flight. You can minimize it into a corner, but
+  don't close it: your copilot needs it to handle the radio.
+- **Leave the subtitles on.**
+
+If something is missing, the copilot tells you.
 
 <nav class="guide-nav"><a href="./">← Guide contents</a></nav>

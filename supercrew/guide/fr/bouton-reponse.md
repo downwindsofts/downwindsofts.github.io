@@ -8,8 +8,11 @@ title: SuperCrew — Le bouton de réponse
 
 Le copilote vous pose des questions et attend vos réponses aux check-lists. Un seul bouton suffit.
 
+Sans rien régler, **Ctrl+Maj+Espace** répond déjà. Un bouton de manette est plus pratique en vol.
+
 ## L'assigner
 
+Avant le vol : **Assigner à ma manette** ou **Changer de touche**, sur l'écran *Votre prochain vol*. À tout moment :
 **Réglages › C/L, manette, clavier** :
 
 - **Manette** : cliquez **Assigner**, puis appuyez sur le bouton voulu.

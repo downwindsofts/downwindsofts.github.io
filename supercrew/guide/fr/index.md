@@ -24,7 +24,7 @@ Ce guide est court exprès. Pour voler tout de suite : **Installation**, puis **
 ## Pour aller plus loin
 
 5. [Le vol, moment par moment](vol.md) — ce que fait le copilote et ce qu'il attend de vous, du parking au parking.
-6. [Le contrôle aérien](atc.md) — appels automatiques ou sur votre ordre, le menu Demande, VFR et IFR.
+6. [Le contrôle aérien](atc.md) — appels automatiques ou sur votre ordre, le menu Demande, VFR et IFR, la carrière.
 7. [Les check-lists](check-lists.md) — celles de l'avion, les niveaux de détail, l'éditeur, vos propres items.
 8. [Les avions](avions.md) — les profils dédiés, et tous les autres.
 9. [Le bouton de réponse, la manette et le clavier](bouton-reponse.md)

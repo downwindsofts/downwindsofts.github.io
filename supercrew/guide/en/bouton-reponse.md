@@ -8,8 +8,11 @@ title: SuperCrew — The respond button
 
 The copilot asks you questions and waits for your answers to the checklists. A single button is enough.
 
+Without setting anything, **Ctrl+Shift+Space** already answers. A joystick button is handier in flight.
+
 ## Assigning it
 
+Before the flight: **Assign to my joystick** or **Change the key**, on the *Your next flight* screen. At any time:
 **Settings › C/L, joystick, keys**:
 
 - **Joystick**: click **Assign**, then press the button you want.

@@ -20,11 +20,12 @@ The easiest way to discover SuperCrew: a short flight, at the gate, aircraft col
 
 ## Start the flight
 
-First set what you want (see *The mode*, below), then click **Start the flight** in SuperCrew: it connects to MSFS
-and the crew starts at once. It recognizes the aircraft:
+The *Your next flight* screen tells you when everything is ready, and reminds you how to send the plan and answer the
+copilot. Once green, click **Start the flight**. SuperCrew connects to MSFS and the crew starts at once. It
+recognizes the aircraft:
 
-- **Fenix A320, FlyByWire A32NX, Boeing 737 MAX 8, ATR 42-600**: dedicated profiles, the copilot works their controls
-  and reads their own checklists.
+- **Fenix A320, FlyByWire A32NX, iniBuilds A320neo V2 and A330, Boeing 737 MAX 8, ATR 42-600**: dedicated profiles, the
+  copilot works their controls and reads their own checklists.
 - **Other aircraft**: the copilot reads the aircraft's checklists (those of its EFB), makes the callouts and handles
   the radio, but only touches the standard controls. You work the rest.
 
@@ -38,8 +39,8 @@ The flight ends with its last checklist (securing the aircraft). The crew then w
 
 ## The mode
 
-In **Settings › Crew** (the first section), choose what the crew does. The other settings follow: those your mode
-doesn't use are hidden.
+**Full copilot** is chosen from the start: nothing to do if that is what you want. To change it: **Settings › Crew**. The
+other settings follow: those your mode doesn't use are hidden.
 
 | Mode | The copilot… |
 |---|---|

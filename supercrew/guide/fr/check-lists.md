@@ -15,12 +15,14 @@ sont pas faits, il vous le dit et attend.
 La carte des check-lists, à gauche de la fenêtre, montre la check-list en cours et l'item à répondre. Ses boutons
 permettent de lancer une check-list, de la **marquer faite** sans la lire, ou de l'**arrêter**.
 
+Pour répondre moins souvent, cochez **Le copilote répond aux items de checklist qu'il peut vérifier** (**Réglages ›
+Équipage**) : il ne vous reste que ce qui est faux, ou qu'il ne peut pas vérifier.
+
 Une question coupée par la radio ou une annonce est reposée juste après.
 
 ## D'où elles viennent
 
-- **Avions à profil dédié** (Fenix A320, FlyByWire A32NX, Boeing 737 MAX 8, ATR 42-600) : les check-lists de
-  SuperCrew pour cet avion.
+- **Avions à profil dédié** (voir [Les avions](avions.md)) : les check-lists de SuperCrew pour cet avion.
 - **Tous les autres** : celles de l'EFB de l'avion dans MSFS 2024. Le **Niveau des checklists EFB** (Standard, Avancé,
   Expert) règle combien d'items sont lus.
 

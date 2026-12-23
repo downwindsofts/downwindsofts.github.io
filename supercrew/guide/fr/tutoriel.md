@@ -21,10 +21,10 @@ Avionics**. Chargez le vol et attendez d'être dans le cockpit, avion froid et s
 
 ## 2. Commencer le vol
 
-![SuperCrew, le vol chargé : le bouton Commencer le vol en haut](images/tuto/02-commencer.png)
+![SuperCrew, le vol chargé : le bouton Commencer le vol](images/tuto/02-commencer.png)
 
-Dans SuperCrew, cliquez **Commencer le vol**. L'équipage monte à bord : le nom de l'avion et la phase s'affichent en
-haut, ses check-lists à gauche.
+Une fois le vol chargé, l'écran affiche **Prêt**, au vert : cliquez **Commencer le vol**. L'équipage monte à bord : le nom
+de l'avion et la phase s'affichent en haut, ses check-lists à gauche.
 
 ## 3. Mise sous tension et préparation
 

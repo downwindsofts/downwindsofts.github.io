@@ -19,7 +19,7 @@ mode choisi ; ici, le mode **Copilote complet**.
   Il vérifie ensuite votre altitude autorisée et votre transpondeur.
 - **Les check-lists de préparation.** « … checklist? » : répondez avec votre bouton, il la lit.
 
-L'ordre du départ s'affiche dans le journal : SuperCrew ne propose une étape que lorsque la précédente est faite.
+SuperCrew suit l'ordre du départ : il ne propose une étape que lorsque la précédente est faite.
 
 ## Repoussage et mise en route
 
@@ -64,6 +64,11 @@ Pas de repoussage (un parking en épi, une sortie en avant) ? Le copilote demand
 - Le contrôleur vous donne la sortie de piste, puis un **stand libre** et le roulage pour l'atteindre.
 - Check-lists après l'atterrissage, au parking, puis mise en sécurité : le vol est terminé.
 - L'équipage vous attend pour le suivant : **Commencer le vol**, ou la mise sous tension.
+
+## En cabine
+
+Le chef de cabine et le poste s'adressent aux passagers, de l'accueil à l'arrivée. Pour voler sans : décochez **Annonces
+cabine** dans **Réglages › Équipage**.
 
 ## Quand quelque chose coince
 

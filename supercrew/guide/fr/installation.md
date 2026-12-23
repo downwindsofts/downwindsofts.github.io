@@ -13,6 +13,8 @@ Il vous faut **Microsoft Flight Simulator 2024** (édition Microsoft Store ou St
 Installez SuperCrew depuis le **Microsoft Store**, puis lancez-la. Elle s'ouvre dans une petite fenêtre, à poser à côté
 du simulateur ou sur un second écran (l'épingle de la barre de titre la garde au premier plan).
 
+Quand une nouvelle version sort, l'écran *Votre prochain vol* vous la propose : **Installer**, puis relancez SuperCrew.
+
 ## 2. Le paquet SuperCrew dans MSFS
 
 SuperCrew a besoin de son propre paquet dans le simulateur. Il contient :
@@ -22,7 +24,8 @@ SuperCrew a besoin de son propre paquet dans le simulateur. Il contient :
 - les **chevrons de roulage** verts, qui montrent au sol l'itinéraire donné par le contrôleur.
 
 Au premier lancement, SuperCrew l'installe tout seul dans le dossier **Community** de MSFS.
-**Faites-le simulateur fermé** : MSFS ne voit un nouveau paquet qu'à son démarrage.
+**Faites-le simulateur fermé** : MSFS ne voit un nouveau paquet qu'à son démarrage. S'il tournait, SuperCrew vous demande
+de le redémarrer.
 
 SuperCrew affiche **« MSFS 2024 introuvable »** ? MSFS n'a encore jamais été lancé sur ce compte Windows : lancez-le une
 première fois, fermez-le, puis relancez SuperCrew.
@@ -49,8 +52,8 @@ les écouter.
 ## 4. Le bouton de réponse (conseillé)
 
 Le copilote vous pose des questions (« Before start checklist? ») : vous répondez avec **le bouton de réponse**.
-Assignez-le à un bouton de votre manette ou à une touche du clavier : **Réglages › C/L, manette, clavier**. Il
-fonctionne même quand la fenêtre de SuperCrew n'est pas au premier plan.
+**Ctrl+Maj+Espace** marche tout de suite, même quand la fenêtre de SuperCrew n'est pas au premier plan. Plus pratique en
+vol : un bouton de votre manette, avec **Assigner à ma manette** sur l'écran *Votre prochain vol*.
 
 ## C'est prêt
 

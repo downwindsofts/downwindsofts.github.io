@@ -25,7 +25,7 @@ This guide is short on purpose. To fly right away: **Installation**, then **Firs
 ## Going further
 
 5. [The flight, step by step](vol.md) — what the copilot does and what he expects from you, from gate to gate.
-6. [Air traffic control](atc.md) — automatic calls or on your order, the Request menu, VFR and IFR.
+6. [Air traffic control](atc.md) — automatic calls or on your order, the Request menu, VFR and IFR, career mode.
 7. [Checklists](check-lists.md) — the aircraft's own, the levels of detail, the editor, your own items.
 8. [Aircraft](avions.md) — the dedicated profiles, and all the others.
 9. [The respond button, joystick and keyboard](bouton-reponse.md)
