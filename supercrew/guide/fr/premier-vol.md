@@ -31,6 +31,9 @@ l'avion :
 
 Voir [Les avions](avions.md).
 
+> **Vous avez du matériel (volets, phares, radios…) ?** Dites d'abord au copilote ce que vous gardez :
+> [Votre matériel : qui fait quoi](installation.md#5-votre-matériel--qui-fait-quoi).
+
 Si SuperCrew s'est connecté tout seul (démarré avec MSFS), l'équipage est à bord et vous attend : cliquez **Commencer le
 vol**, ou mettez simplement l'avion sous tension.
 

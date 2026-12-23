@@ -25,8 +25,8 @@ SuperCrew follows the departure sequence: it only offers a step once the previou
 
 - The copilot asks for pushback. The tug moves up and hooks up, the ground engineer talks to you on the interphone:
   **release the parking brake** when he asks.
-- During the pushback, engine start is approved: start the engines, or let the copilot do it on aircraft with a
-  dedicated profile. He tells you each step that is yours.
+- During the pushback, engine start is approved: start the engines. The levers (ENG MASTER, fuel) are yours: on
+  aircraft with a dedicated profile, the copilot asks you for them one by one and takes care of the rest.
 - At the end of the pushback, **set the parking brake**. The tug unhooks and drives away.
 
 No pushback (an angled stand, a power-out exit)? The copilot then asks for engine start only.

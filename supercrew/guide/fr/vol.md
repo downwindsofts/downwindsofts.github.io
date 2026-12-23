@@ -25,8 +25,8 @@ SuperCrew suit l'ordre du départ : il ne propose une étape que lorsque la pré
 
 - Le copilote demande le repoussage. Le tracteur s'avance et s'attelle, le mécanicien vous parle à l'interphone :
   **relâchez le frein de parc** quand il le demande.
-- Pendant le repoussage, la mise en route est autorisée : démarrez les moteurs, ou laissez le copilote le faire sur les
-  avions à profil dédié. Il vous annonce chaque étape qui vous revient.
+- Pendant le repoussage, la mise en route est autorisée : démarrez les moteurs. Les leviers (ENG MASTER, carburant)
+  sont à vous : sur les avions à profil dédié, le copilote vous les demande un par un et s'occupe du reste.
 - À la fin du repoussage, **serrez le frein de parc**. Le tracteur se détache et s'en va.
 
 Pas de repoussage (un parking en épi, une sortie en avant) ? Le copilote demande alors la mise en route seule.

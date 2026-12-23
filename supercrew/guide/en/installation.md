@@ -54,6 +54,34 @@ The copilot asks you questions ("Before start checklist?"): you answer with **th
 **Ctrl+Shift+Space** works right away, even when the SuperCrew window is not in front. Handier in flight: a joystick
 button, with **Assign to my joystick** on the *Your next flight* screen.
 
+## 5. Your hardware: who does what
+
+Throttle quadrant, flap lever, light panel… Set up your hardware in MSFS or in its own software, as usual: SuperCrew
+changes nothing there. Then tell it what you keep.
+
+> **The rule: what you have for real at your fingertips is yours. The rest is the copilot's.**
+
+| Controls | Who takes care of them? |
+|---|---|
+| Thrust, gear, parking brake, ENG MASTER or fuel levers | **Always you.** Nothing to set. |
+| FCU or MCP, EFIS (QNH, STD), MCDU, transponder code | **Always you.** The copilot checks. |
+| Flaps in flight | **Always you.** The copilot confirms. |
+| Flaps on the ground, spoilers, lights, panels, COM radio… | **The copilot** from the start. Choose **Captain** for those you have for real. |
+
+A flap lever on your desk, but left to the copilot? On the ground, the aircraft's lever will move, and yours will no
+longer match. Set to
+**Captain**, the copilot asks you at the right moment, then confirms when it is in position.
+
+To choose, once and for all:
+
+1. Load your aircraft and click **Start the flight**: the list of controls follows the aircraft.
+2. In **Settings › Crew › Who does what in the flows**, set to **Captain** what you have for real.
+3. At the gate, engines off, click **Check my controls**, just above. The copilot calls each position of the thrust, the
+   flaps, the spoilers and the parking brake, then tells you what did not answer.
+
+No hardware, everything with the mouse? Skip this step. On an aircraft without a dedicated profile, the copilot touches
+little: see [Aircraft](avions.md).
+
 ## Ready
 
 On to the [first flight](premier-vol.md).

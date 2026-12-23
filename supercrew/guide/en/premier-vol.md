@@ -31,6 +31,9 @@ recognizes the aircraft:
 
 See [Aircraft](avions.md).
 
+> **You have hardware (flaps, lights, radios…)?** First tell the copilot what you keep:
+> [Your hardware: who does what](installation.md#5-your-hardware-who-does-what).
+
 If SuperCrew connected by itself (started with MSFS), the crew is on board and waiting for you: click **Start the
 flight**, or simply power up the aircraft.
 

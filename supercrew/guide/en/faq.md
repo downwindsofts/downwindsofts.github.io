@@ -71,6 +71,17 @@ for the arrival. The controller accepts it as long as the tailwind stays light.
 enough if there's no ground power unit next to the aircraft. When the copilot asks you ("Ground power on the tablet
 please"), ask for it from the aircraft's tablet (on the ATR, its own tablet: DC and AC).
 
+## Your hardware
+
+**The copilot moves a control I have for real (flaps, lights…).** It is still the copilot's. Set it to **Captain** in
+**Settings › Crew › Who does what in the flows**: the copilot will ask you instead of moving it.
+See [Your hardware: who does what](installation.md#5-your-hardware-who-does-what).
+
+**The copilot waits for a control I don't have.** The other way round: set it back to **Copilot**, in the same place.
+
+**My lever doesn't match the aircraft's.** At the gate, engines off, click **Settings › Crew › Check my controls**. If a
+position isn't taken, correct it in the MSFS settings or in your hardware's software.
+
 ## The voice
 
 **No voice.** Check that **voice callouts** are on (status bar) and the volume in **Settings › Voices**. On first

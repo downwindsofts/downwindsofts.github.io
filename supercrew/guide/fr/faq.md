@@ -72,6 +72,17 @@ pour l'arrivée. Le contrôleur l'accepte tant que le vent arrière reste faible
 enfoncés ne suffisent pas s'il n'y a pas de groupe à côté de l'avion. Quand le copilote vous le demande (« Ground power
 on the tablet please »), demandez-le depuis la tablette de l'avion (sur l'ATR, sa propre tablette : courant continu et alternatif).
 
+## Votre matériel
+
+**Le copilote bouge une commande que j'ai en vrai (volets, phares…).** Elle lui est encore confiée. Passez-la sur
+**Captain** dans **Réglages › Équipage › Qui actionne quoi dans les flows** : il vous la demandera au lieu de la bouger.
+Voir [Votre matériel : qui fait quoi](installation.md#5-votre-matériel--qui-fait-quoi).
+
+**Le copilote attend une commande que je n'ai pas.** C'est l'inverse : remettez-la sur **Copilote**, au même endroit.
+
+**Mon levier ne correspond pas à celui de l'avion.** Au parking, moteurs coupés, cliquez **Réglages › Équipage › Vérifier
+mes commandes**. Si une position n'est pas prise, corrigez-la dans les réglages de MSFS ou du logiciel de votre matériel.
+
 ## La voix
 
 **Pas de voix.** Vérifiez que les **annonces vocales** sont activées (barre d'état) et le volume dans **Réglages ›
