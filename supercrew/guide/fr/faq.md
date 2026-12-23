@@ -72,12 +72,12 @@ on the tablet please »), demandez-le depuis la tablette de l'avion (sur l'ATR, 
 ## La voix
 
 **Pas de voix.** Vérifiez que les **annonces vocales** sont activées (barre d'état) et le volume dans **Réglages ›
-Voix**. Au premier lancement, la voix Kokoro se télécharge : attendez la fin du téléchargement.
+Voix**. Au premier lancement, la voix naturelle se télécharge : attendez la fin du téléchargement.
 
-**Kokoro ne s'installe pas.** Le journal du vol dit pourquoi (connexion, place sur le disque, fichier refusé à la
+**La voix naturelle ne s'installe pas.** Le journal du vol dit pourquoi (connexion, place sur le disque, fichier refusé à la
 vérification). SuperCrew réessaie à chaque lancement ; en attendant, il parle avec une voix anglaise de Windows.
 
-**« Installez une voix anglaise ».** Les annonces sont en anglais, comme en vrai. Si la voix Kokoro n'est pas
+**« Installez une voix anglaise ».** Les annonces sont en anglais, comme en vrai. Si la voix naturelle n'est pas
 disponible, SuperCrew se sert d'une voix anglaise de Windows : **Paramètres Windows › Heure et langue › Voix**,
 ajoutez une voix anglaise, puis relancez SuperCrew.
 

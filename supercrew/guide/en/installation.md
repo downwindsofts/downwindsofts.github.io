@@ -35,9 +35,9 @@ To check: **Settings › General › SuperCrew package in MSFS**. It should say 
 ## 3. The voice
 
 The copilot and the controllers speak with synthetic voices that run on your PC (no online service).
-On first launch, SuperCrew downloads the **Kokoro** voice (334 MB, once; about 370 MB on disk) from github.com,
+On first launch, SuperCrew downloads its **natural voice** (334 MB, once; about 370 MB on disk) from github.com,
 without asking: the status bar shows the progress. The file is checked before it is installed. While it downloads,
-the copilot already speaks with a Windows voice; Kokoro takes over as soon as it is ready. No connection that day?
+the copilot already speaks with a Windows voice; the natural voice takes over as soon as it is ready. No connection that day?
 SuperCrew tries again on the next launch.
 
 Sentences already spoken are kept on disk to be replayed at once (500 MB at most; the oldest are deleted by

@@ -71,12 +71,12 @@ please"), ask for it from the aircraft's tablet (on the ATR, its own tablet: DC 
 ## The voice
 
 **No voice.** Check that **voice callouts** are on (status bar) and the volume in **Settings › Voices**. On first
-launch, the Kokoro voice downloads: wait for the download to finish.
+launch, the natural voice downloads: wait for the download to finish.
 
-**Kokoro doesn't install.** The flight log says why (connection, disk space, file rejected by the check). SuperCrew
+**The natural voice doesn't install.** The flight log says why (connection, disk space, file rejected by the check). SuperCrew
 tries again at each launch; meanwhile, it speaks with an English Windows voice.
 
-**"No English voice".** Callouts are in English, as in real life. If the Kokoro voice isn't available, SuperCrew uses
+**"No English voice".** Callouts are in English, as in real life. If the natural voice isn't available, SuperCrew uses
 an English Windows voice: **Windows Settings › Time & language › Speech**, add an English voice, then restart
 SuperCrew.
 

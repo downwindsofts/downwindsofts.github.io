@@ -35,9 +35,9 @@ Pour vérifier : **Réglages › Général › Paquet SuperCrew dans MSFS**. Il 
 ## 3. La voix
 
 Le copilote et les contrôleurs parlent avec des voix de synthèse qui tournent sur votre PC (aucun service en ligne).
-Au premier lancement, SuperCrew télécharge la voix **Kokoro** (334 Mo, une seule fois ; environ 370 Mo sur le
+Au premier lancement, SuperCrew télécharge sa **voix naturelle** (334 Mo, une seule fois ; environ 370 Mo sur le
 disque) depuis github.com, sans rien vous demander : la barre d'état affiche la progression. Le fichier est vérifié
-avant d'être installé. Pendant le téléchargement, le copilote parle déjà avec une voix de Windows ; Kokoro prend le
+avant d'être installé. Pendant le téléchargement, le copilote parle déjà avec une voix de Windows ; la voix naturelle prend le
 relais dès qu'elle est prête. Sans connexion ce jour-là, SuperCrew réessaie au lancement suivant.
 
 Les phrases déjà prononcées sont gardées sur le disque pour être rejouées aussitôt (500 Mo au plus ; les plus
