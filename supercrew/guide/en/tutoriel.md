@@ -10,6 +10,8 @@ A whole flight, step by step: what you see, what you hear, what you do. The exam
 copilot** mode, on an aircraft with a dedicated profile. On another aircraft, the copilot simply leaves you more to
 do. (The pictures show the app in French; the English one is laid out the same way.)
 
+Would you rather watch? [The guided tour on video](https://youtu.be/dy6SXLRkz_Q) follows a whole flight, from gate to gate.
+
 ## 1. Prepare the flight in MSFS
 
 ![The flight plan in the MSFS 2024 EFB, Route page](../fr/images/tuto/01-plan-efb.png)

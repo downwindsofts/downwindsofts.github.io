@@ -14,6 +14,8 @@ check-lists et fait les annonces, et un contrôle aérien qui vous parle du park
 Ce guide est court exprès. Pour voler tout de suite : **Installation**, puis **Premier vol en 10 minutes**. Un souci :
 **Dépannage**.
 
+**En vidéo :** [la visite guidée d'un vol complet](https://youtu.be/rZS0Z970QPM), expliquée à l'écran étape par étape (18 minutes).
+
 ## Pour commencer
 
 1. [Installation](installation.md) — l'appli, son paquet dans MSFS, la voix.

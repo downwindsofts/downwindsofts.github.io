@@ -15,6 +15,8 @@ scenery.
 This guide is short on purpose. To fly right away: **Installation**, then **First flight in 10 minutes**. A problem:
 **Troubleshooting**.
 
+**On video:** [the guided tour of a whole flight](https://youtu.be/dy6SXLRkz_Q), explained on screen step by step (18 minutes).
+
 ## Getting started
 
 1. [Installation](installation.md) — the app, its package in MSFS, the voice.

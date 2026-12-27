@@ -10,6 +10,8 @@ Un vol complet, étape par étape : ce que vous voyez, ce que vous entendez, ce 
 court en mode **Copilote complet**, sur un avion à profil dédié. Sur un autre avion, le copilote vous laisse
 simplement plus de choses à faire.
 
+Vous préférez regarder ? [La visite guidée en vidéo](https://youtu.be/rZS0Z970QPM) suit un vol complet, du parking au parking.
+
 ## 1. Préparer le vol dans MSFS
 
 ![Le plan de vol dans l'EFB de MSFS 2024, page Route](images/tuto/01-plan-efb.png)
