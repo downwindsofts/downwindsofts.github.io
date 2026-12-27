@@ -25,7 +25,7 @@ running: prefer a combination.
 
 | Press | Effect |
 |---|---|
-| **Short** | Yes: starts the offered checklist, answers the current item ("Checked"), accepts what the copilot offers. |
+| **Short** | Yes: starts the offered checklist, answers the current item ("Checked"), accepts what the copilot offers, gives the order shown ("Gear up"). |
 | **Long** (0.8 s) | **Standby**: the crew waits. Another press resumes. |
 
 The window's respond button (at the bottom of the checklist card) does the same, with its current text.

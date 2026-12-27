@@ -25,7 +25,7 @@ SuperCrew tourne : préférez une combinaison.
 
 | Appui | Effet |
 |---|---|
-| **Court** | Oui : lance la check-list proposée, répond à l'item en cours (« Checked »), accepte ce que propose le copilote. |
+| **Court** | Oui : lance la check-list proposée, répond à l'item en cours (« Checked »), accepte ce que propose le copilote, donne l'ordre affiché (« Rentrer le train »). |
 | **Long** (0,8 s) | **Standby** : l'équipage attend. Un nouvel appui reprend. |
 
 Le bouton de réponse de la fenêtre (en bas de la carte des check-lists) fait la même chose, avec son texte du moment.

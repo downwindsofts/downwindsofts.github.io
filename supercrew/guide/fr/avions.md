@@ -21,7 +21,7 @@ l'avion et lit ses propres check-lists.
 - **ATR 42-600** (MSFS 2024) : le copilote vous demande les leviers de condition au bon moment de la mise en route.
 
 Ce que vous gardez, commande par commande (vos manettes physiques, par exemple), se choisit dans **Réglages ›
-Équipage › Qui actionne quoi dans les flows** : le copilote vous le demande, puis confirme quand c'est en position.
+Équipage › Qui fait quoi ?**, avion par avion : le copilote vous le demande, puis confirme quand c'est en position.
 
 ## Tous les autres avions
 

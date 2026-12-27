@@ -26,7 +26,8 @@ SuperCrew suit l'ordre du départ : il ne propose une étape que lorsque la pré
 - Le copilote demande le repoussage. Le tracteur s'avance et s'attelle, le mécanicien vous parle à l'interphone :
   **relâchez le frein de parc** quand il le demande.
 - Pendant le repoussage, la mise en route est autorisée : démarrez les moteurs. Les leviers (ENG MASTER, carburant)
-  sont à vous : sur les avions à profil dédié, le copilote vous les demande un par un et s'occupe du reste.
+  sont à vous : sur les avions à profil dédié, le copilote vous les demande un par un et s'occupe du reste. Vous pouvez
+  aussi [les lui confier](installation.md#donner-un-ordre-au-copilote).
 - À la fin du repoussage, **serrez le frein de parc**. Le tracteur se détache et s'en va.
 
 Pas de repoussage (un parking en épi, une sortie en avant) ? Le copilote demande alors la mise en route seule.
@@ -35,7 +36,7 @@ Pas de repoussage (un parking en épi, une sortie en avant) ? Le copilote demand
 
 - Le copilote demande le roulage et collationne l'itinéraire. Il s'affiche en **chevrons verts** au sol et sur la carte
   de l'onglet **Roulage** : prochain taxiway, distance, point d'arrêt.
-- Une piste à traverser : il demande l'autorisation au contrôleur le moment venu.
+- Une piste à traverser : elle est marquée **✕** dans l'itinéraire, et le copilote l'annonce avant d'y arriver.
 - Au point d'attente : la check-list avant décollage, puis « ready for departure ».
 
 ## Décollage et montée
@@ -63,7 +64,7 @@ Pas de repoussage (un parking en épi, une sortie en avant) ? Le copilote demand
 
 - Le contrôleur vous donne la sortie de piste, puis un **stand libre** et le roulage pour l'atteindre.
 - Check-lists après l'atterrissage, au parking, puis mise en sécurité : le vol est terminé.
-- L'équipage vous attend pour le suivant : **Commencer le vol**, ou la mise sous tension.
+- L'équipage vous attend pour le suivant : **Commencer le vol**.
 
 ## En cabine
 

@@ -27,6 +27,7 @@ SuperCrew follows the departure sequence: it only offers a step once the previou
   **release the parking brake** when he asks.
 - During the pushback, engine start is approved: start the engines. The levers (ENG MASTER, fuel) are yours: on
   aircraft with a dedicated profile, the copilot asks you for them one by one and takes care of the rest.
+  You can also [give them to him](installation.md#giving-the-copilot-an-order).
 - At the end of the pushback, **set the parking brake**. The tug unhooks and drives away.
 
 No pushback (an angled stand, a power-out exit)? The copilot then asks for engine start only.
@@ -35,7 +36,7 @@ No pushback (an angled stand, a power-out exit)? The copilot then asks for engin
 
 - The copilot asks for taxi and reads back the route. It shows as **green chevrons** on the ground and on the map of
   the **Taxi** tab: next taxiway, distance, holding point.
-- A runway to cross: he asks the controller for clearance when the time comes.
+- A runway to cross: it is marked **✕** in the route, and the copilot calls it before you reach it.
 - At the holding point: the before takeoff checklist, then "ready for departure".
 
 ## Takeoff and climb
@@ -63,7 +64,7 @@ No pushback (an angled stand, a power-out exit)? The copilot then asks for engin
 
 - The controller gives you the runway exit, then a **free stand** and the taxi route to it.
 - After landing checklist, at the gate, then securing the aircraft: the flight is over.
-- The crew waits for the next one: **Start the flight**, or powering up.
+- The crew waits for the next one: **Start the flight**.
 
 ## In the cabin
 

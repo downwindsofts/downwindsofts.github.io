@@ -21,8 +21,8 @@ The easiest way to discover SuperCrew: a short flight, at the gate, aircraft col
 ## Start the flight
 
 The *Your next flight* screen tells you when everything is ready, and reminds you how to send the plan and answer the
-copilot. Once green, click **Start the flight**. SuperCrew connects to MSFS and the crew starts at once. It
-recognizes the aircraft:
+copilot. SuperCrew connects by itself and shows the aircraft it recognized. Adjust your settings if you wish: the crew
+waits, saying and touching nothing. Once green, click **Start the flight**: it starts at once. Depending on the aircraft:
 
 - **Fenix A320, FlyByWire A32NX, iniBuilds A320neo V2 and A330, Boeing 737 MAX 8, ATR 42-600**: dedicated profiles, the
   copilot works their controls and reads their own checklists.
@@ -34,11 +34,10 @@ See [Aircraft](avions.md).
 > **You have hardware (flaps, lights, radios…)?** First tell the copilot what you keep:
 > [Your hardware: who does what](installation.md#5-your-hardware-who-does-what).
 
-If SuperCrew connected by itself (started with MSFS), the crew is on board and waiting for you: click **Start the
-flight**, or simply power up the aircraft.
+Nothing starts without this button. If you start the engines without having pressed it, the copilot reminds you once.
 
 The flight ends with its last checklist (securing the aircraft). The crew then waits for the next one, the same way:
-**Start the flight**, or powering up.
+**Start the flight**.
 
 ## The mode
 
@@ -65,9 +64,9 @@ In detail:
 | Tunes the NAV frequencies and the course | ✓ ¹ | — | ✓ | ✓ ¹ |
 | Sums up the ATIS | ✓ | ✓ | ✓ | — |
 | SuperCrew's pushback and taxi chevrons | ✓ | ✓ | ✓ | — |
-| The crew waits for you on board (**Start the flight**) | ✓ | ✓ | — | ✓ |
+| The crew waits for you on board (**Start the flight**) | ✓ | ✓ | ✓ | ✓ |
 
-¹ Unless you keep your radios (**Settings › Crew › Who does what in the flows**).
+¹ Unless you keep your radios (**Settings › Crew › Who does what?**).
 
 In **Hands-off copilot**, the copilot touches nothing, radios included: you set the frequencies the controller
 gives.

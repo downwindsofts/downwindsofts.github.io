@@ -62,7 +62,8 @@ The copilot asks for pushback. The tug comes and hooks up; the ground engineer t
 
 ## 7. Engine start
 
-During the pushback, the copilot starts the engines (or tells you when to do it). Then the after start checklist.
+**You do:** during the pushback, start the engines when the copilot asks you to. You can also
+[give them to the copilot](installation.md#giving-the-copilot-an-order). Then comes the after start checklist.
 
 ## 8. Taxi
 

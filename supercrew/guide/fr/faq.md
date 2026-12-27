@@ -15,8 +15,8 @@ simulateur s'est fermé entre-temps : relancez-le, chargez un vol, puis réessay
 **« MSFS dans les menus : chargez un vol ».** SuperCrew attend que vous soyez dans le cockpit. C'est aussi le cas dans les
 écrans de la carrière, entre deux missions.
 
-**« Avion changé : reconnectez-vous ».** Vous avez changé d'avion pendant que SuperCrew était connecté : déconnectez,
-puis reconnectez.
+**« Avion changé : reconnexion automatique ».** Vous avez changé d'avion pendant que SuperCrew était connecté : il se
+reconnecte seul en quelques secondes.
 
 **L'écran principal ne s'affiche pas, et SuperCrew parle de WebView2.** L'écran principal de SuperCrew
 utilise Microsoft Edge WebView2, présent sur Windows 11 et sur presque tous les Windows 10 à jour. S'il manque,
@@ -75,10 +75,11 @@ on the tablet please »), demandez-le depuis la tablette de l'avion (sur l'ATR, 
 ## Votre matériel
 
 **Le copilote bouge une commande que j'ai en vrai (volets, phares…).** Elle lui est encore confiée. Passez-la sur
-**Captain** dans **Réglages › Équipage › Qui actionne quoi dans les flows** : il vous la demandera au lieu de la bouger.
+**Captain** dans **Réglages › Équipage › Qui fait quoi ?** : il vous la demandera au lieu de la bouger.
 Voir [Votre matériel : qui fait quoi](installation.md#5-votre-matériel--qui-fait-quoi).
 
-**Le copilote attend une commande que je n'ai pas.** C'est l'inverse : remettez-la sur **Copilote**, au même endroit.
+**Le copilote attend une commande que je n'ai pas (train, volets…).** C'est l'inverse : passez-la sur **Copilote**, au même
+endroit. Le train, les volets en vol et le démarrage des moteurs, il les manœuvre ensuite sur votre ordre.
 
 **Mon levier ne correspond pas à celui de l'avion.** Au parking, moteurs coupés, cliquez **Réglages › Équipage › Vérifier
 mes commandes**. Si une position n'est pas prise, corrigez-la dans les réglages de MSFS ou du logiciel de votre matériel.

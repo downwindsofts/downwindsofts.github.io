@@ -17,8 +17,7 @@ theme. The rest is in the other tabs.
 ## General
 
 - **Language** of the interface, applied at once. The radio, the callouts and the checklists stay in English.
-- **Simulator**: **Connect when a flight is loaded**, **Start with MSFS**,
-  **WinCtrl (ex-WinWing) MCDU screen** (see [Aircraft](avions.md#winctrl-ex-winwing-mcdu-screen)).
+- **Simulator**: **Start with MSFS**, **WinCtrl (ex-WinWing) MCDU screen** (see [Aircraft](avions.md#winctrl-ex-winwing-mcdu-screen)).
 - **Appearance**: the theme (Airbus, Boeing, Colors, Horizon, or automatic by aircraft), the background transparency.
 - **Record flights**: for the [debrief](debriefing.md) and to help us analyze a problem.
 - **SuperCrew package in MSFS**: its state, its install folder, **Install** and **Create the link in Community**.
@@ -27,7 +26,8 @@ theme. The rest is in the other tabs.
 
 - **Mode**: what the crew does (see [First flight](premier-vol.md#the-mode)).
 - **Call out each flow action**: to learn the flows; unticked, they are silent as on the line.
-- **Who does what in the flows**: what you keep, control by control.
+- **Who does what?**: what you keep and what the copilot does, by groups or control by control, aircraft by aircraft (see
+  [Your hardware](installation.md#5-your-hardware-who-does-what)).
 - **The copilot answers the checklist items he can check**: see [Checklists](check-lists.md).
 - **Cabin announcements**: the purser and the flight deck speak to the passengers.
 - **Check my controls**: see [Aircraft](avions.md#check-your-controls).
@@ -36,7 +36,7 @@ theme. The rest is in the other tabs.
 
 - **Radio callsign**: empty, the simulator's.
 - **Controller's voice** and volume; a voice you don't like can be left out of the draw.
-- **Other aircraft on the frequency** (none, light, busy) and their volume.
+- **Other aircraft on the frequency** (none, light, medium, busy) and their volume.
 - **Copilot radio calls on the ground**: by himself, or on your order.
 - **VFR circuit**: the copilot's help, or radio only.
 - **Career missions: our ATC in flight**: see [In career mode](atc.md#in-career-mode).

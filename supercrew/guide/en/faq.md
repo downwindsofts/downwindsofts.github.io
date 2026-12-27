@@ -15,8 +15,8 @@ the meantime: start it again, load a flight, then try again.
 **"MSFS in the menus: load a flight".** SuperCrew waits until you are in the cockpit. The career's screens, between two
 missions, count as menus too.
 
-**"Aircraft changed: connect again".** You changed aircraft while SuperCrew was connected: disconnect, then connect
-again.
+**"Aircraft changed: reconnecting by itself".** You changed aircraft while SuperCrew was connected: it connects again
+by itself within a few seconds.
 
 **The main screen doesn't show, and SuperCrew mentions WebView2.** SuperCrew's main screen uses Microsoft
 Edge WebView2, which comes with Windows 11 and almost every up-to-date Windows 10. If it is missing, SuperCrew shows
@@ -74,10 +74,11 @@ please"), ask for it from the aircraft's tablet (on the ATR, its own tablet: DC 
 ## Your hardware
 
 **The copilot moves a control I have for real (flaps, lights…).** It is still the copilot's. Set it to **Captain** in
-**Settings › Crew › Who does what in the flows**: the copilot will ask you instead of moving it.
+**Settings › Crew › Who does what?**: the copilot will ask you instead of moving it.
 See [Your hardware: who does what](installation.md#5-your-hardware-who-does-what).
 
-**The copilot waits for a control I don't have.** The other way round: set it back to **Copilot**, in the same place.
+**The copilot waits for a control I don't have (gear, flaps…).** The other way round: set it to **Copilot**, in the same
+place. The gear, the flaps in flight and the engine start, he then moves on your order.
 
 **My lever doesn't match the aircraft's.** At the gate, engines off, click **Settings › Crew › Check my controls**. If a
 position isn't taken, correct it in the MSFS settings or in your hardware's software.

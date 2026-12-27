@@ -64,23 +64,34 @@ d'habitude : SuperCrew n'y change rien. Dites-lui ensuite ce que vous gardez.
 
 | Commandes | Qui s'en charge ? |
 |---|---|
-| Poussée, train, frein de parc, ENG MASTER ou leviers de carburant | **Toujours vous.** Rien à régler. |
-| FCU ou MCP, EFIS (QNH, STD), MCDU, code transpondeur | **Toujours vous.** Le copilote vérifie. |
-| Volets en vol | **Toujours vous.** Le copilote confirme. |
+| Poussée, frein de parc, FCU ou MCP, EFIS (QNH, STD), MCDU, code transpondeur, arrêt des moteurs | **Toujours vous.** Rien à régler. |
+| Train, volets en vol, démarrage des moteurs | **Vous** au départ. Choisissez **Copilote** si vous n'avez pas ces leviers : il les manœuvre **sur votre ordre**. |
 | Volets au sol, spoilers, phares, panneaux, radio COM… | **Le copilote** au départ. Choisissez **Captain** pour celles que vous avez en vrai. |
 
 Un levier de volets sur votre bureau, mais laissé au copilote ? Au sol, il bougera celui de l'avion, et le vôtre ne
 correspondra plus. Réglé sur **Captain**, le copilote vous le demande au bon moment, puis confirme quand c'est en position.
 
-Pour choisir, une fois pour toutes :
+Pour choisir, une fois par avion :
 
-1. Chargez votre avion et cliquez **Commencer le vol** : la liste des commandes suit l'avion.
-2. Dans **Réglages › Équipage › Qui actionne quoi dans les flows**, passez sur **Captain** ce que vous avez en vrai.
+1. Chargez votre avion et attendez que SuperCrew l'affiche : chaque avion a ses propres choix.
+2. Dans **Réglages › Équipage › Qui fait quoi ?**, passez sur **Captain** ce que vous avez en vrai : un groupe entier (les
+   phares, les panneaux…), ou une commande à la fois avec **Au détail**.
 3. Au parking, moteurs coupés, cliquez **Vérifier mes commandes**, juste au-dessus. Le copilote annonce chaque position de
    la poussée, des volets, des spoilers et du frein de parc, puis vous dit ce qui n'a pas répondu.
 
 Pas de matériel, tout à la souris ? Passez cette étape. Sur un avion sans profil dédié, le copilote touche à peu de
 choses : voir [Les avions](avions.md).
+
+### Donner un ordre au copilote
+
+Train, volets en vol ou moteurs confiés au copilote : il ne bouge rien sans votre ordre. Le moment venu, le bouton de
+réponse affiche l'ordre (« Rentrer le train », « Volets 2 », « Démarrer les moteurs ») : un appui suffit. À tout autre
+moment en vol, le menu **Équipage** propose le train et les volets. Trop vite pour les volets ou le train ? Il ne le fait
+pas.
+
+Un bouton physique impose sa position à l'avion : si vous avez **ENG MODE** en vrai, laissez-le sur **Captain**. Vous le
+tournez, et le copilote met les **ENG MASTER**. De même pour le train et les volets : si le levier ne suit pas, le copilote
+vous le demande.
 
 ## C'est prêt
 

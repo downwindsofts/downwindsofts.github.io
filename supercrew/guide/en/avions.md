@@ -21,7 +21,7 @@ reads its own checklists.
 - **ATR 42-600** (MSFS 2024): the copilot asks you for the condition levers at the right moment of the engine start.
 
 What you keep, control by control (your physical throttles, for example), is chosen in **Settings › Crew › Who does
-what in the flows**: the copilot asks you, then confirms when it is in position.
+what?**, aircraft by aircraft: the copilot asks you, then confirms when it is in position.
 
 ## All other aircraft
 

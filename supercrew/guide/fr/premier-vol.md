@@ -21,8 +21,8 @@ Le plus simple pour découvrir SuperCrew : un vol court, au parking, avion froid
 ## Commencer le vol
 
 L'écran *Votre prochain vol* vous dit quand tout est prêt, et rappelle comment envoyer le plan et répondre au copilote.
-Au vert, cliquez **Commencer le vol**. SuperCrew se connecte à MSFS et l'équipage commence aussitôt. Il reconnaît
-l'avion :
+SuperCrew se connecte tout seul et affiche l'avion reconnu. Faites vos réglages si besoin : l'équipage attend, sans rien
+dire ni toucher. Au vert, cliquez **Commencer le vol** : il commence aussitôt. Selon l'avion :
 
 - **Fenix A320, FlyByWire A32NX, A320neo V2 et A330 d'iniBuilds, Boeing 737 MAX 8, ATR 42-600** : profils dédiés, le
   copilote manœuvre ses commandes et lit ses propres check-lists.
@@ -34,11 +34,10 @@ Voir [Les avions](avions.md).
 > **Vous avez du matériel (volets, phares, radios…) ?** Dites d'abord au copilote ce que vous gardez :
 > [Votre matériel : qui fait quoi](installation.md#5-votre-matériel--qui-fait-quoi).
 
-Si SuperCrew s'est connecté tout seul (démarré avec MSFS), l'équipage est à bord et vous attend : cliquez **Commencer le
-vol**, ou mettez simplement l'avion sous tension.
+Rien ne commence sans ce bouton. Si vous démarrez les moteurs sans l'avoir pressé, le copilote vous le rappelle une fois.
 
 Le vol se termine avec sa dernière check-list (la mise en sécurité). L'équipage vous attend alors pour le suivant, de la
-même façon : **Commencer le vol**, ou la mise sous tension.
+même façon : **Commencer le vol**.
 
 ## Le mode
 
@@ -66,9 +65,9 @@ En détail :
 | Règle les fréquences NAV et la course | ✓ ¹ | — | ✓ | ✓ ¹ |
 | Résume l'ATIS | ✓ | ✓ | ✓ | — |
 | Repoussage et chevrons de roulage de SuperCrew | ✓ | ✓ | ✓ | — |
-| L'équipage vous attend à bord (**Commencer le vol**) | ✓ | ✓ | — | ✓ |
+| L'équipage vous attend à bord (**Commencer le vol**) | ✓ | ✓ | ✓ | ✓ |
 
-¹ Sauf si vous gardez vos radios (**Réglages › Équipage › Qui actionne quoi dans les flows**).
+¹ Sauf si vous gardez vos radios (**Réglages › Équipage › Qui fait quoi ?**).
 
 En **Copilote sans les mains**, le copilote ne touche à rien, radios comprises : c'est vous qui affichez les
 fréquences que le contrôleur donne.

@@ -63,24 +63,33 @@ changes nothing there. Then tell it what you keep.
 
 | Controls | Who takes care of them? |
 |---|---|
-| Thrust, gear, parking brake, ENG MASTER or fuel levers | **Always you.** Nothing to set. |
-| FCU or MCP, EFIS (QNH, STD), MCDU, transponder code | **Always you.** The copilot checks. |
-| Flaps in flight | **Always you.** The copilot confirms. |
+| Thrust, parking brake, FCU or MCP, EFIS (QNH, STD), MCDU, transponder code, engine shutdown | **Always you.** Nothing to set. |
+| Gear, flaps in flight, engine start | **You** from the start. Choose **Copilot** if you don't have these levers: he moves them **on your order**. |
 | Flaps on the ground, spoilers, lights, panels, COM radio… | **The copilot** from the start. Choose **Captain** for those you have for real. |
 
 A flap lever on your desk, but left to the copilot? On the ground, the aircraft's lever will move, and yours will no
-longer match. Set to
-**Captain**, the copilot asks you at the right moment, then confirms when it is in position.
+longer match. Set to **Captain**, the copilot asks you at the right moment, then confirms when it is in position.
 
-To choose, once and for all:
+To choose, once per aircraft:
 
-1. Load your aircraft and click **Start the flight**: the list of controls follows the aircraft.
-2. In **Settings › Crew › Who does what in the flows**, set to **Captain** what you have for real.
+1. Load your aircraft and wait until SuperCrew shows it: each aircraft has its own choices.
+2. In **Settings › Crew › Who does what?**, set to **Captain** what you have for real: a whole group (the lights, the
+   panels…), or one control at a time with **One by one**.
 3. At the gate, engines off, click **Check my controls**, just above. The copilot calls each position of the thrust, the
    flaps, the spoilers and the parking brake, then tells you what did not answer.
 
 No hardware, everything with the mouse? Skip this step. On an aircraft without a dedicated profile, the copilot touches
 little: see [Aircraft](avions.md).
+
+### Giving the copilot an order
+
+Gear, flaps in flight or engines given to the copilot: he moves nothing without your order. When the time comes, the
+respond button shows the order ("Gear up", "Flaps 2", "Start the engines"): one press is enough. At any other time in
+flight, the **Crew** menu offers the gear and the flaps. Too fast for the flaps or the gear? He won't do it.
+
+A physical knob imposes its position on the aircraft: if you have **ENG MODE** for real, leave it on **Captain**. You
+turn it, and the copilot sets the **ENG MASTER** switches. The same goes for the gear and the flaps: if the lever doesn't
+follow, the copilot asks you for it.
 
 ## Ready
 

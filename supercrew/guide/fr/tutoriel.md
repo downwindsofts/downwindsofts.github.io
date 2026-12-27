@@ -62,8 +62,8 @@ Le copilote demande le repoussage. Le tracteur arrive et s'attelle ; le mécanic
 
 ## 7. La mise en route
 
-Pendant le repoussage, le copilote démarre les moteurs (ou vous dit quand le faire). Puis la check-list après mise en
-route.
+**Vous faites :** pendant le repoussage, démarrez les moteurs quand le copilote vous le demande. Vous pouvez aussi
+[les lui confier](installation.md#donner-un-ordre-au-copilote). Puis vient la check-list après mise en route.
 
 ## 8. Le roulage
 
