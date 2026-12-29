@@ -45,7 +45,7 @@ Pas de repoussage (un parking en épi, une sortie en avant) ? Le copilote demand
   climb »… puis les check-lists après décollage.
 - Le contrôleur vous donne caps, niveaux et changements de fréquence. **Affichez-les sur votre pilote automatique** : le
   copilote collationne, puis vérifie que c'est fait.
-- Au niveau de transition, il vous rappelle le calage standard.
+- À l'altitude de transition, il vous rappelle le calage standard.
 
 ## Croisière et descente
 

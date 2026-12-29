@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }}</title>
+{% if page.lang == "fr" %}{% assign about = "SuperCrew pour MSFS 2024 : un contrôle aérien du stand au stand, un copilote qui répond à la radio pour vous et une équipe au sol." %}{% else %}{% assign about = "SuperCrew for MSFS 2024: air traffic control from gate to gate, a first officer who answers the radio for you, and a ground crew." %}{% endif %}
+<meta name="description" content="{{ about }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Downwind Software">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ about }}">
+<meta property="og:url" content="https://downwindsofts.github.io{{ page.url }}">
+<meta property="og:image" content="https://downwindsofts.github.io/supercrew/img/push.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/supercrew/img/icon.png">
 <link rel="stylesheet" href="/supercrew/style.css">
 </head>
