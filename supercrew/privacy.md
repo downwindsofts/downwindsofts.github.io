@@ -5,7 +5,7 @@ layout: supercrew
 
 # SuperCrew — Privacy policy
 
-*Last updated: 5 December 2026 · Publisher: Downwind Software*
+*Last updated: 29 December 2026 · Publisher: Downwind Software*
 
 **In short: SuperCrew collects no personal data. It has no account, no analytics, no advertising and no crash
 reporting. Everything it records stays on your computer.**
@@ -39,6 +39,15 @@ SuperCrew is distributed through the Microsoft Store and displays its screen wit
 may collect diagnostic data according to your Windows settings and Microsoft's privacy statement
 (https://privacy.microsoft.com). SuperCrew itself does not add to it.
 
+## This website
+
+This applies to our web pages only, not to the SuperCrew app. To know how many people read them, we count visits with
+**GoatCounter** (goatcounter.com), without cookies: the page and the site you come from, the browser, the operating
+system, the screen width, the country or region, and clicks on the Microsoft Store buttons. Your IP address is used for
+the count, but not stored: only totals are kept. The data is hosted in the European Union. The app's help button opens the guide on
+this website: it is then counted like any other visit. See GoatCounter's privacy policy:
+https://www.goatcounter.com/help/privacy
+
 ## Children
 
 SuperCrew does not knowingly collect any data from anyone, children included.
@@ -57,7 +66,7 @@ Questions: **downwindsofts@gmail.com**
 
 # SuperCrew — Politique de confidentialité
 
-*Dernière mise à jour : 5 décembre 2026 · Éditeur : Downwind Software*
+*Dernière mise à jour : 29 décembre 2026 · Éditeur : Downwind Software*
 
 **En bref : SuperCrew ne collecte aucune donnée personnelle. Pas de compte, pas de statistiques d'usage, pas de
 publicité, pas de rapport de plantage. Tout ce qu'il enregistre reste sur votre ordinateur.**
@@ -90,6 +99,15 @@ Comme pour toute requête Internet, ces serveurs voient votre adresse IP. SuperC
 SuperCrew est distribué par le Microsoft Store et affiche son écran avec Microsoft Edge WebView2. Microsoft peut
 collecter des données de diagnostic selon vos réglages de Windows et sa déclaration de confidentialité
 (https://privacy.microsoft.com). SuperCrew n'y ajoute rien.
+
+## Ce site web
+
+Ceci concerne seulement nos pages web, pas l'application SuperCrew. Pour savoir combien de personnes les lisent, nous
+comptons les visites avec **GoatCounter** (goatcounter.com), sans cookies : la page et le site d'où vous venez, le
+navigateur, le système, la largeur de l'écran, le pays ou la région, et les clics sur les boutons du Microsoft Store.
+Votre adresse IP sert au comptage, mais n'est pas conservée : seuls des totaux sont gardés. Les données sont hébergées
+dans l'Union européenne. Le bouton d'aide de l'application ouvre le guide sur ce site : cette visite est comptée comme
+les autres. Politique de GoatCounter : https://www.goatcounter.com/help/privacy
 
 ## Enfants
 

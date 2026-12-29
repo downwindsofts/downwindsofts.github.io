@@ -19,3 +19,5 @@ Flight Simulator 2024. 7-day free trial on the Microsoft Store.
 - Guide: [English](/supercrew/guide/en/) · [Français](/supercrew/guide/fr/)
 - [Support](/supercrew/support)
 - [YouTube](https://www.youtube.com/@DownwindSoftware)
+
+<script data-goatcounter="https://downwind.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
