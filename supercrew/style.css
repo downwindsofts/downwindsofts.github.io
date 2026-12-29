@@ -19,8 +19,8 @@ a{color:var(--cyan)}
 .hero-text{max-width:600px}
 .eyebrow{color:var(--cyan);font-size:15px;text-shadow:0 0 14px rgba(63,224,255,.55)}
 .hero h1{font:600 clamp(52px,8vw,92px)/1 Bahnschrift,"Segoe UI",system-ui,sans-serif;letter-spacing:.01em;margin:10px 0 14px}
-.tagline{font-style:italic;color:#cfe2f3;font-size:19px;margin:0 0 18px}
-.lead{font-size:19px;color:var(--ink);margin:0 0 30px}
+.tagline{font-style:italic;color:#cfe2f3;font-size:18px;margin:0 0 30px}
+.lead{font-size:25px;line-height:1.35;color:var(--ink);margin:0 0 16px}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:18px}
 .cta img{height:56px;display:block}
 .cta .note{color:var(--dim);font-size:15px}
